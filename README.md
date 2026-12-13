@@ -79,9 +79,8 @@ This project demonstrates how workforce data can support evidence-based HR decis
 
 ## Dataset
 
-This project uses a synthetic workforce dataset containing 500 employee records. The data is intended for educational, analytical, and portfolio demonstration purposes.
 
-Observed relationships represent descriptive findings and do not establish causation.
+
 
 ## Author
 
