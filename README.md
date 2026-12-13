@@ -8,7 +8,7 @@ This project demonstrates how workforce data can support evidence-based HR decis
 
 ## Dashboard Preview
 
-![Workforce Intelligence Dashboard](workforce%20intelligence.pdf.png)
+![Workforce Intelligence Dashboard](wfintel.png)
 
 ## Key Performance Indicators
 
